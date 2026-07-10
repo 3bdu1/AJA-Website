@@ -62,7 +62,13 @@ h1{
 
 .button{
 
-    display:inline-block;
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
 
     text-decoration:none;
 
@@ -70,9 +76,11 @@ h1{
 
     color:white;
 
-    padding:18px 42px;
+    padding:18px 36px;
 
-    border-radius:50px;
+    border-radius:16px;
+
+    border:1px solid transparent;
 
     font-weight:600;
 
@@ -83,9 +91,11 @@ h1{
 
 .button:hover{
 
-    transform:translateY(-2px) scale(1.02);
+    background:#222;
 
-    box-shadow:0 12px 30px rgba(0,0,0,.15);
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
 
 }
 
